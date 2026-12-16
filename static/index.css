@@ -35,7 +35,7 @@ p {
 }
 
 body{
-    background-image: url(../static/img/background_index.jpeg);
+    background-image: url(../static/img/fundo.png);
     background-position-x: center;
     background-size: cover;
     background-repeat: no-repeat;
