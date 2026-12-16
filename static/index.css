@@ -41,26 +41,3 @@ body{
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
-
-.menu {
-    display: flex;
-    gap: 12px;
-    justify-content: center;
-}
-
-.botao, .voltar {
-    background-color: #171b35;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 8px;
-    text-decoration: none;
-    cursor: pointer;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.botao:hover, .voltar:hover {
-    background-color: #6254e8;
-    transform: translateY(-2px);
-}

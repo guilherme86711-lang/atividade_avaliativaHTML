@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Localização e canais de contato da empresa</title>
+  <path d="M96 266c71-42 102-13 165-35s92-59 156-37 90 8 130-24" fill="none" stroke="#334155" stroke-width="20" stroke-linecap="round"/>
+  <path d="M96 266c71-42 102-13 165-35s92-59 156-37 90 8 130-24" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 13"/>
+  <path d="M320 61c-53 0-94 41-94 92 0 66 94 157 94 157s94-91 94-157c0-51-41-92-94-92z" fill="#ef4444" stroke="#fecaca" stroke-width="6"/>
+  <circle cx="320" cy="153" r="34" fill="#fff"/>
+  <circle cx="320" cy="153" r="18" fill="#ef4444"/>
+  <rect x="111" y="96" width="112" height="76" rx="14" fill="#0f172a" stroke="#67e8f9" stroke-width="5"/>
+  <path d="m122 109 45 34 45-34" fill="none" stroke="#67e8f9" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="433" y="218" width="97" height="76" rx="15" fill="#1e40af" stroke="#bfdbfe" stroke-width="5"/>
+  <path d="M454 251c14 17 29 17 43 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="190" cy="253" r="10" fill="#fbbf24"/>
+  <circle cx="477" cy="104" r="10" fill="#34d399"/>
+  <path d="M477 114v22m-11-11h22" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+</svg>

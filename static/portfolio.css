@@ -51,3 +51,16 @@ p{text-align: center;
 .btn-voltar:hover span {
     transform: translateX(-5px);
 }
+body{
+    background-image: url(../static/img/fundo.png);
+    background-position-x: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+img {
+    display: flex;
+    max-width: 30%;
+    margin: 5px auto;
+}

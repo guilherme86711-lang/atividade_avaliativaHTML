@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Equipe colaborando em um projeto</title>
+  <circle cx="320" cy="180" r="149" fill="#1e3a8a" opacity=".4"/>
+  <path d="M171 279c4-48 38-75 79-75s75 27 79 75" fill="#38bdf8"/>
+  <path d="M310 279c4-54 42-85 89-85s85 31 89 85" fill="#818cf8"/>
+  <path d="M235 178c-25 0-43-20-43-45s18-43 43-43 43 18 43 43-18 45-43 45z" fill="#fcd34d"/>
+  <path d="M399 171c-28 0-48-21-48-48s20-45 48-45 48 18 48 45-20 48-48 48z" fill="#fb923c"/>
+  <path d="M276 224c15-20 34-30 58-30s43 10 58 30" fill="none" stroke="#c4b5fd" stroke-width="8" stroke-linecap="round"/>
+  <path d="M320 65v-24m-12 12h24" stroke="#67e8f9" stroke-width="6" stroke-linecap="round"/>
+  <path d="m147 126-17-10m17 10-17 10m380-42 17-10m-17 10 17 10" stroke="#a5f3fc" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="320" cy="148" r="27" fill="#fca5a5"/>
+  <path d="M275 280c3-39 21-62 45-62s42 23 45 62" fill="#34d399"/>
+</svg>

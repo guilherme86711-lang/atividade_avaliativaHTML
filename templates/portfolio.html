@@ -5,11 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="../static/portfolio.css">
+    <link rel="stylesheet" href="../static/botoes.css">
+    <link rel="stylesheet" href="../static/ilustracoes.css">
 </head>
 <body>
+<img src="../static/img/logo.png">
+
+
+
     <h1>
         NOSSOS PROJETOS DISPONIVEIS
     </h1>
+    <img class="ilustracao-pagina" src="../static/img/portfolio.svg" alt="Ilustração de projetos digitais exibidos em computador e celular">
     <p>
         <div class="projetos">
     <p>Sistema de Gestão Empresarial</p>
@@ -23,10 +30,13 @@
     <p>Sistema de Atendimento ao Cliente</p>
     <p>Plataforma de Gestão de Recursos Humanos</p>
 </div>
-    </p>
-    <a href="../templates/index.html" class="btn-voltar">
-    <span>←</span> PÁGINA INICIAL
-</a>
-    
+    <nav class="menu">
+        <a href="{{ url_for('inicio') }}" class="botao">Início</a>
+        <a href="{{ url_for('sobre') }}" class="botao">Sobre nós</a>
+        <a href="{{ url_for('servicos') }}" class="botao">Serviços</a>
+        <a href="{{ url_for('equipe') }}" class="botao">Equipe</a>
+        <a href="{{ url_for('portfolio') }}" class="botao">Portfólio</a>
+        <a href="{{ url_for('contato') }}" class="botao">Contato</a>
+</nav>
 </body>
 </html>

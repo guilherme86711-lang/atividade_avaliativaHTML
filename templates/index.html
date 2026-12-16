@@ -5,12 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CODEXA</title>
     <link rel="stylesheet" href="../static/index.css">
+    <link rel="stylesheet" href="../static/botoes.css">
+    <link rel="stylesheet" href="../static/ilustracoes.css">
 </head>
 
+
+
+
+
 <body>
+    
+
+
+
     <img src="../static/img/logo.png">
     <h1>Bem-Vindo ao nosso site!</h1>
         <h2>QUEM SOMOS:</h2>
+        <img class="ilustracao-pagina" src="../static/img/inicio.svg" alt="Ilustração de um computador conectado a uma rede de ideias">
 
         <p>A Conexa é uma empresa especializada no desenvolvimento de sistemas e soluções tecnológicas, criada com o
         propósito de transformar ideias em ferramentas digitais que facilitam o dia a dia de pessoas e empresas.
@@ -21,14 +32,13 @@
         Por isso, trabalhamos com dedicação e compromisso para entregar soluções que acompanham a evolução do mercado e
         ajudam nossos clientes a alcançar seus objetivos.
         Conexa Tecnologia – Desenvolvendo sistemas, conectando possibilidades e transformando ideias em soluções!</p>
-
-<nav class="menu">
-    <a href="sobre.html" class="botao">Sobre nós</a>
-    <a href="servicos.html" class="botao">Serviços</a>
-    <a href="projetos.html" class="botao">Equipe</a>
-    <a href="portfolio.html" class="botao">Portfólio</a>
-    <a href="contato.html" class="botao">Contato</a>
-</nav>
-
+    <nav class="menu">
+        <a href="{{ url_for('inicio') }}" class="botao">Início</a>
+        <a href="{{ url_for('sobre') }}" class="botao">Sobre nós</a>
+        <a href="{{ url_for('servicos') }}" class="botao">Serviços</a>
+        <a href="{{ url_for('equipe') }}" class="botao">Equipe</a>
+        <a href="{{ url_for('portfolio') }}" class="botao">Portfólio</a>
+        <a href="{{ url_for('contato') }}" class="botao">Contato</a>
+    </nav>
 </body>
 </html>

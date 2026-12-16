@@ -5,10 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SERVIÇOS</title>
     <link rel="stylesheet" href="../static/servicos.css">
+    <link rel="stylesheet" href="../static/botoes.css">
+    <link rel="stylesheet" href="../static/ilustracoes.css">
 </head>
 <body>
+
+
+
+
 <img src="../static/img/logo.png">
     <h1>Nossos Serviços: </h1>
+    <img class="ilustracao-pagina" src="../static/img/servicos.svg" alt="Ilustração de um computador com ferramentas e suporte tecnológico">
 <p>
     A Conexa é uma empresa de tecnologia especializada no desenvolvimento de sistemas e soluções digitais
     personalizadas. Nosso objetivo é oferecer ferramentas inovadoras que facilitem processos, otimizem o
@@ -21,8 +28,14 @@
     soluções eficientes e práticas. Na Conexa, transformamos ideias em tecnologia, conectando pessoas, empresas e oportunidades
     por meio de soluções digitais.
 </p>
-    <a href="../templates/index.html" class="btn-voltar">
-    <span>←</span> PÁGINA INICIAL
-</a>
+
+    <nav class="menu">
+        <a href="{{ url_for('inicio') }}" class="botao">Início</a>
+        <a href="{{ url_for('sobre') }}" class="botao">Sobre nós</a>
+        <a href="{{ url_for('servicos') }}" class="botao">Serviços</a>
+        <a href="{{ url_for('equipe') }}" class="botao">Equipe</a>
+        <a href="{{ url_for('portfolio') }}" class="botao">Portfólio</a>
+        <a href="{{ url_for('contato') }}" class="botao">Contato</a>
+    </nav>
 </body>
 </html>

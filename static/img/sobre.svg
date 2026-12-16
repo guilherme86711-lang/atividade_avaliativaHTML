@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Ideias se transformando em soluções</title>
+  <defs>
+    <linearGradient id="bulb" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="320" cy="180" r="148" fill="#1e3a8a" opacity=".35"/>
+  <path d="M320 58c-58 0-98 44-98 96 0 37 19 57 42 82 10 11 14 22 15 34h82c1-12 5-23 15-34 23-25 42-45 42-82 0-52-40-96-98-96z" fill="url(#bulb)" stroke="#fff7ed" stroke-width="6"/>
+  <path d="M284 278h72m-64 20h56m-45 19h34" stroke="#cbd5e1" stroke-width="9" stroke-linecap="round"/>
+  <path d="M320 102v45m-54-20 27 31m81-31-27 31" fill="none" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+  <path d="m320 147-24 34h24l-8 35 34-47h-24l8-22z" fill="#fff7ed"/>
+  <path d="M191 98l-22-21m302 21 22-21M169 185h-31m364 0h-31M214 54l-12-29m236 29 12-29" stroke="#67e8f9" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="143" cy="77" r="7" fill="#a5f3fc"/>
+  <circle cx="501" cy="77" r="7" fill="#a5f3fc"/>
+</svg>

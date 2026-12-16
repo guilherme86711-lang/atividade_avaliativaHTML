@@ -5,11 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>equipe</title>
     <link rel="stylesheet" href="../static/equipe.css">
+    <link rel="stylesheet" href="../static/botoes.css">
+    <link rel="stylesheet" href="../static/ilustracoes.css">
 </head>
 <body>
+    <img src="../static/img/logo.png">
+    
+
+
+
     <h1>
         Nossa equipe é composta por:
     </h1>
+    <img class="ilustracao-pagina" src="../static/img/equipe.svg" alt="Ilustração de três pessoas colaborando em equipe">
     
     <div class="container">
     <p>Guilherme Barbosa</p>
@@ -22,11 +30,15 @@
     <p>Ana Clara Ribeiro</p>
     <p>Matheus Ferreira</p>
     <p>Isabela Martins</p>
-    
-    <a href="../templates/index.html" class="btn-voltar">
-    <span>←</span> PÁGINA INICIAL
-</a>
-</div>
 
+    </div>
+    <nav class="menu">
+        <a href="{{ url_for('inicio') }}" class="botao">Início</a>
+        <a href="{{ url_for('sobre') }}" class="botao">Sobre nós</a>
+        <a href="{{ url_for('servicos') }}" class="botao">Serviços</a>
+        <a href="{{ url_for('equipe') }}" class="botao">Equipe</a>
+        <a href="{{ url_for('portfolio') }}" class="botao">Portfólio</a>
+        <a href="{{ url_for('contato') }}" class="botao">Contato</a>
+    </nav>
 </body>
 </html>
